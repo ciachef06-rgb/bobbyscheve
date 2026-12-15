@@ -1,0 +1,218 @@
+/* Bobby Scheve — Art Deco private chef site
+   Palette: deep green + black, antique gold, ivory */
+
+:root{
+  --green:#0b2e26;
+  --green-deep:#071f1a;
+  --black:#0d0d0c;
+  --gold:#c9a227;
+  --gold-soft:#e3c766;
+  --gold-dim:rgba(201,162,39,.45);
+  --ivory:#f5efe0;
+  --ivory-dim:#d9d2bd;
+  --ink:#1c1a14;
+  --paper:#faf6ea;
+  --serif-display:"Cinzel",serif;
+  --serif-body:"Cormorant Garamond",Georgia,serif;
+  --sans:"Jost",system-ui,sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;background:var(--paper);color:var(--ink);
+  font-family:var(--serif-body);font-size:1.22rem;line-height:1.6;
+}
+.skip{position:absolute;left:-999px;top:0;background:var(--gold);color:var(--black);padding:.5rem 1rem;font-family:var(--sans);z-index:50}
+.skip:focus{left:0}
+a{color:inherit}
+.wrap{max-width:1080px;margin:0 auto;padding:0 1.4rem}
+.wrap.narrow{max-width:760px}
+.center{text-align:center}
+.eyebrow{
+  font-family:var(--sans);letter-spacing:.34em;text-transform:uppercase;
+  font-size:.78rem;font-weight:500;color:var(--gold);text-align:center;margin:0 0 .8rem;
+}
+.eyebrow.left{text-align:left}
+h1,h2,h3{font-family:var(--serif-display);font-weight:600;line-height:1.2;margin:0}
+h2{font-size:clamp(1.7rem,4vw,2.4rem);text-align:center}
+.two-col h2{text-align:left}
+h3{font-size:1.25rem;letter-spacing:.02em}
+
+/* ---------- header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:40;
+  background:var(--green-deep);color:var(--ivory);
+  border-bottom:3px double var(--gold);
+}
+.header-inner{max-width:1080px;margin:0 auto;padding:.65rem 1.4rem;display:flex;align-items:center;justify-content:space-between;gap:1rem}
+.monogram{display:flex;align-items:center;gap:.7rem;text-decoration:none;color:var(--gold-soft);font-family:var(--serif-display);letter-spacing:.14em;font-size:1.05rem;text-transform:uppercase}
+.monogram svg{width:40px;height:40px;color:var(--gold)}
+.site-nav{display:flex;gap:1.6rem;align-items:center}
+.site-nav a{font-family:var(--sans);font-size:.86rem;letter-spacing:.18em;text-transform:uppercase;text-decoration:none;color:var(--ivory)}
+.site-nav a:hover{color:var(--gold-soft)}
+.site-nav .nav-cta{border:1px solid var(--gold);padding:.42rem .95rem;color:var(--gold-soft)}
+.site-nav .nav-cta:hover{background:var(--gold);color:var(--green-deep)}
+.nav-toggle{display:none;background:none;border:1px solid var(--gold);color:var(--gold-soft);font-family:var(--sans);letter-spacing:.15em;text-transform:uppercase;font-size:.8rem;padding:.45rem .9rem;cursor:pointer}
+
+/* ---------- hero ---------- */
+.hero{
+  background:
+    radial-gradient(ellipse at 50% -10%,rgba(201,162,39,.16),transparent 60%),
+    linear-gradient(180deg,var(--green) 0%,var(--green-deep) 100%);
+  color:var(--ivory);padding:3.2rem 1.2rem 3.8rem;text-align:center;
+}
+.hero-frame{
+  max-width:860px;margin:0 auto;padding:2.6rem 1.6rem 2.8rem;position:relative;
+  border:1px solid var(--gold-dim);
+  outline:1px solid var(--gold-dim);outline-offset:6px;
+  background:rgba(0,0,0,.14);
+}
+.hero-frame::before,.hero-frame::after{
+  content:"";position:absolute;width:26px;height:26px;border-color:var(--gold);border-style:solid;
+}
+.hero-frame::before{top:-2px;left:-2px;border-width:2px 0 0 2px}
+.hero-frame::after{bottom:-2px;right:-2px;border-width:0 2px 2px 0}
+.deco-fan{color:var(--gold);width:150px;height:auto;display:block;margin:0 auto 1rem}
+.deco-fan.small{width:110px}
+.deco-fan.tiny{width:80px;margin-bottom:.4rem}
+.hero h1{font-size:clamp(2.6rem,8vw,4.6rem);letter-spacing:.06em;color:var(--ivory);text-transform:uppercase}
+.hero .eyebrow{color:var(--gold-soft)}
+.hero-rule{display:flex;align-items:center;justify-content:center;gap:.7rem;margin:1.1rem auto;max-width:340px}
+.hero-rule span{height:1px;background:var(--gold);flex:1}
+.hero-rule i{width:9px;height:9px;background:var(--gold);transform:rotate(45deg);display:block}
+.tagline{font-size:clamp(1.45rem,3.6vw,2rem);line-height:1.45;margin:.4rem auto 1rem;max-width:620px}
+.tagline em{color:var(--gold-soft)}
+.hero-sub{max-width:560px;margin:0 auto 1.8rem;color:var(--ivory-dim);font-size:1.15rem}
+.hero-actions{display:flex;gap:1rem;justify-content:center;flex-wrap:wrap}
+.btn{
+  font-family:var(--sans);letter-spacing:.18em;text-transform:uppercase;font-size:.85rem;
+  text-decoration:none;padding:.85rem 1.7rem;display:inline-block;transition:all .18s ease;
+}
+.btn-gold{background:var(--gold);color:var(--green-deep);border:1px solid var(--gold);font-weight:600}
+.btn-gold:hover{background:var(--gold-soft)}
+.btn-outline{border:1px solid var(--gold-dim);color:var(--gold-soft)}
+.btn-outline:hover{border-color:var(--gold);color:var(--gold-soft)}
+.btn.big{font-size:.95rem;padding:1rem 2.2rem}
+.hero-note{margin:1.6rem 0 0;font-family:var(--sans);font-size:.8rem;letter-spacing:.22em;text-transform:uppercase;color:var(--ivory-dim)}
+
+/* ---------- photo placeholders ---------- */
+.photo-strip{display:grid;grid-template-columns:repeat(3,1fr);gap:0;background:var(--black)}
+.photo-slot{margin:0;min-height:230px;display:flex}
+.slot-inner{
+  flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;
+  padding:1.6rem;color:var(--ivory-dim);
+  border:1px dashed var(--gold-dim);margin:14px;
+  background:
+    repeating-linear-gradient(45deg,rgba(201,162,39,.05) 0 10px,transparent 10px 20px),
+    #12291f;
+}
+.slot-label{font-family:var(--sans);letter-spacing:.3em;text-transform:uppercase;font-size:.7rem;color:var(--gold);border:1px solid var(--gold-dim);padding:.3rem .7rem;margin-bottom:.8rem}
+.slot-inner p{margin:0;font-size:1.02rem;max-width:260px}
+
+/* ---------- sections ---------- */
+.section{padding:4.2rem 0}
+.section.band{background:var(--green);color:var(--ivory)}
+.section.band h2{color:var(--ivory)}
+.deco-divider{display:flex;align-items:center;justify-content:center;gap:.6rem;margin:1rem auto 2.2rem;max-width:300px}
+.deco-divider span{height:1px;background:var(--gold);flex:1}
+.deco-divider i{width:8px;height:8px;background:var(--gold);transform:rotate(45deg);display:block}
+.two-col .deco-divider{margin-left:0;justify-content:flex-start}
+.two-col{display:grid;grid-template-columns:1.5fr 1fr;gap:3rem;align-items:start}
+.two-col p{margin:0 0 1.1rem}
+.fact-card{
+  border:1px solid var(--gold);padding:1.6rem 1.5rem;background:#fffdf4;
+  box-shadow:8px 8px 0 rgba(11,46,38,.12);
+}
+.fact-card h3{text-align:center;letter-spacing:.14em;text-transform:uppercase;font-size:1rem;color:var(--green);margin-bottom:1rem}
+.fact-card ul{list-style:none;margin:0;padding:0}
+.fact-card li{padding:.65rem 0;border-top:1px solid rgba(201,162,39,.35);display:flex;flex-direction:column}
+.fact-card li:first-child{border-top:none}
+.fact-card strong{font-family:var(--sans);font-weight:600;font-size:.78rem;letter-spacing:.22em;text-transform:uppercase;color:var(--gold);margin-bottom:.15rem}
+.fact-card span{font-size:1.08rem;line-height:1.45}
+
+/* ---------- services ---------- */
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.card{
+  border:1px solid var(--gold-dim);padding:2rem 1.6rem;text-align:center;background:rgba(0,0,0,.16);
+  display:flex;flex-direction:column;
+}
+.card-mark{width:56px;color:var(--gold);margin:0 auto .9rem}
+.card h3{color:var(--gold-soft);margin-bottom:.7rem}
+.card p{margin:0 0 1rem;color:var(--ivory-dim);font-size:1.1rem}
+.card .card-price{margin-top:auto;font-family:var(--serif-display);color:var(--ivory);font-size:1.05rem;letter-spacing:.05em;border-top:1px solid var(--gold-dim);padding-top:1rem}
+.band-note{text-align:center;max-width:640px;margin:2.2rem auto 0;color:var(--ivory-dim);font-size:1.1rem}
+
+/* ---------- steps & courses ---------- */
+.steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:1.6rem;text-align:center}
+.steps li{border-top:3px double var(--gold);padding-top:1.4rem}
+.step-num{
+  font-family:var(--serif-display);font-size:1.15rem;color:var(--gold);line-height:1;
+  display:inline-flex;align-items:center;justify-content:center;
+  width:60px;height:60px;margin-bottom:1.2rem;
+  border:1px solid var(--gold);outline:1px solid var(--gold-dim);outline-offset:4px;
+  background:#fffdf4;
+}
+.steps li h3{margin-bottom:.55rem;color:var(--green)}
+.steps li p{margin:0;font-size:1.1rem;color:#3d382b}
+
+.course-structure{
+  margin-top:3.4rem;border:1px solid var(--gold);padding:2.2rem 2rem;background:#fffdf4;
+  box-shadow:8px 8px 0 rgba(11,46,38,.10);
+}
+.course-structure h3{text-align:center;letter-spacing:.12em;text-transform:uppercase;color:var(--green);font-size:1.1rem}
+.course-intro{text-align:center;margin:.7rem auto 1.6rem;max-width:520px}
+.course-list{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:1.2rem 2.4rem}
+.course-list li{border-left:2px solid var(--gold);padding-left:1rem}
+.course-list span{font-family:var(--serif-display);letter-spacing:.08em;text-transform:uppercase;font-size:.95rem;color:var(--green)}
+.course-list p{margin:.2rem 0 0;font-size:1.08rem;color:#3d382b}
+.course-note{text-align:center;margin:1.8rem auto 0;max-width:560px;font-style:italic}
+
+/* ---------- pricing ---------- */
+.price-table{border:1px solid var(--gold);background:rgba(0,0,0,.16)}
+.price-row{
+  display:flex;justify-content:space-between;align-items:baseline;gap:1.2rem;
+  padding:1.05rem 1.4rem;border-top:1px solid var(--gold-dim);font-size:1.15rem;
+}
+.price-row:first-child{border-top:none}
+.price-row strong{font-family:var(--serif-display);color:var(--gold-soft);white-space:nowrap;text-align:right}
+.price-row small{display:block;font-family:var(--serif-body);color:var(--ivory-dim);font-size:.95rem;white-space:normal}
+.price-row span small{display:inline}
+
+/* ---------- inquire ---------- */
+.inquire{background:linear-gradient(180deg,var(--green-deep),var(--green));color:var(--ivory)}
+.inquire h2{color:var(--ivory)}
+.inquire-lede{font-size:1.25rem;color:var(--ivory-dim);max-width:560px;margin:0 auto 2rem}
+.inquire-alt{margin-top:1.6rem;color:var(--ivory-dim)}
+.inquire-alt a{color:var(--gold-soft)}
+.inquire-alt .soon{display:block;margin-top:.7rem;font-size:1rem;font-style:italic}
+
+/* ---------- footer ---------- */
+.site-footer{background:var(--black);color:var(--ivory-dim);padding:3rem 0 2.4rem;border-top:3px double var(--gold)}
+.footer-name{font-family:var(--serif-display);letter-spacing:.2em;text-transform:uppercase;color:var(--ivory);font-size:1.2rem;margin:.2rem 0 .6rem}
+.contact-block{font-size:1.12rem;margin:0 0 .5rem}
+.contact-block a{color:var(--gold-soft);text-decoration:none}
+.contact-block a:hover{text-decoration:underline}
+.footer-site{font-family:var(--sans);letter-spacing:.24em;text-transform:uppercase;font-size:.78rem;color:var(--gold);margin:.4rem 0}
+.footer-fine{font-size:.98rem;font-style:italic;margin:.6rem 0 0}
+
+/* ---------- responsive ---------- */
+@media (max-width:860px){
+  .cards,.steps{grid-template-columns:1fr}
+  .two-col{grid-template-columns:1fr}
+  .photo-strip{grid-template-columns:1fr}
+  .photo-slot{min-height:180px}
+  .course-list{grid-template-columns:1fr}
+  .nav-toggle{display:block}
+  .site-nav{
+    display:none;position:absolute;top:100%;left:0;right:0;
+    background:var(--green-deep);flex-direction:column;align-items:stretch;
+    padding:1rem 1.4rem 1.3rem;gap:1rem;border-bottom:3px double var(--gold);
+  }
+  .site-nav.open{display:flex}
+  .site-nav .nav-cta{text-align:center}
+  .price-row{flex-direction:column;gap:.2rem}
+  .price-row strong{text-align:left}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+}
