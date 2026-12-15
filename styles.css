@@ -76,7 +76,7 @@ h3{font-size:1.25rem;letter-spacing:.02em}
 .deco-fan.small{width:110px}
 .deco-fan.tiny{width:80px;margin-bottom:.4rem}
 .hero-portrait{
-  width:190px;height:238px;object-fit:cover;object-position:top center;display:block;margin:0 auto 1.4rem;
+  width:260px;height:276px;object-fit:cover;object-position:top center;display:block;margin:0 auto 1.4rem;
   border:1px solid var(--gold);outline:1px solid var(--gold-dim);outline-offset:5px;
 }
 .hero h1{font-size:clamp(2.6rem,8vw,4.6rem);letter-spacing:.06em;color:var(--ivory);text-transform:uppercase}
