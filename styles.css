@@ -179,6 +179,7 @@ h3{font-size:1.25rem;letter-spacing:.02em}
 
 /* ---------- pricing ---------- */
 .price-table{border:1px solid var(--gold);background:rgba(0,0,0,.16)}
+.extensions-title{font-family:var(--serif-display);font-size:1.25rem;color:var(--ivory);text-align:center;margin:2rem 0 1rem;letter-spacing:.02em}
 .price-row{
   display:flex;justify-content:space-between;align-items:baseline;gap:1.2rem;
   padding:1.05rem 1.4rem;border-top:1px solid var(--gold-dim);font-size:1.15rem;
